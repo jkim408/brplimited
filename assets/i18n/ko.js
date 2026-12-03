@@ -362,7 +362,7 @@ window.BRP_I18N.ko = {
  "Black plastic wheel holder with N2 cutting wheel, Ø5.6 × 1.08 × Ø1.42 mm, at 145°.": "N2 커팅 휠(Ø5.6 × 1.08 × Ø1.42 mm)이 장착된 검은색 플라스틱 휠 홀더, 145°.",
  "Red plastic wheel holder with N2 cutting wheel, Ø5.6 × 1.08 × Ø1.42 mm, at 155°.": "N2 커팅 휠(Ø5.6 × 1.08 × Ø1.42 mm)이 장착된 빨간색 플라스틱 휠 홀더, 155°.",
  "Developed and ground in-house": "자체 개발, 자체 연삭",
- "BRP began developing tungsten carbide cutting wheels in 2009 and has made them at its Anyang factory since 2010. Since 2014, BRP has manufactured its wheels using an in-house Automatic Grinding Machine that it continues to refine. This has significantly increased production volume and improved quality consistency and production efficiency.": "BRP는 2009년 텅스텐 카바이드 커팅 휠 개발을 시작해 2010년부터 안양 공장에서 생산하고 있습니다. 2014년부터는 자체 개발한 자동 연삭기를 꾸준히 개선하며 휠 생산에 활용하고 있습니다. 이를 통해 생산량을 크게 늘리고, 제품 품질을 더욱 균일하게 유지하며 생산 효율도 높였습니다.",
+ "BRP began developing tungsten carbide cutting wheels in 2009 and has made them at its Anyang factory since 2010. Since 2014, BRP has manufactured its wheels using an in-house Automatic Grinding Machine that it continues to refine. This has significantly increased production volume and improved quality consistency and production efficiency.": "BRP는 2009년 텅스텐 카바이드 커팅 휠 개발을 시작해 2010년부터 안양 공장에서 생산하고 있습니다. 2014년부터는 자체 개발한 Automatic grinding Machine를 꾸준히 개선하며 휠 생산에 활용하고 있습니다. 이를 통해 생산량을 크게 늘리고, 제품 품질을 더욱 균일하게 유지하며 생산 효율도 높였습니다.",
  "BRP highlights": "BRP 주요 서비스",
  "Wheel regrinding": "휠 재연삭",
  "Regrind used wheels": "사용한 휠을",
