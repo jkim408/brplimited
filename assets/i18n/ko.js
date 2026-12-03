@@ -303,6 +303,8 @@ window.BRP_I18N.ko = {
  "Began exporting glass cutting wheels to float glass plants in Turkiye and was registered as an official supplier to Şişecam.": "튀르키예 플로트 유리 공장에 유리 커팅 휠 수출을 시작했으며, Şişecam의 공식 공급업체로 등록되었습니다.",
  "Expanded supply to glass plants in Russia and Europe. Began supplying a Guardian Glass plant in Russia and was registered as an official supplier to Guardian Glass.": "러시아와 유럽의 유리 공장으로 공급을 확대했습니다. Guardian Glass의 러시아 공장에 공급을 시작하고 공식 공급업체로 등록되었습니다.",
  "Plastic wheel holders developed and first exported.": "플라스틱 휠 홀더 개발 및 첫 수출.",
+ "Early 2027": "2027년 초",
+ "BRP Limited plans to change its company name to BRP Industrial Solutions and update its address.": "현 BRP Limited는 BRP Industrial Solutions로 상호를 변경하고 주소도 변경할 예정입니다.",
  "2019–Present": "2019–현재",
  "Supplied special cutting wheels to plants across Europe, the Middle East and South America.": "유럽·중동·남미의 유리 공장에 특수 커팅 휠을 공급했습니다.",
  "BRP completed the development and manufacture of an automated grinding machine to increase cutting wheel productivity and improve quality consistency. The machine is now in production use.": "BRP는 커팅 휠의 생산성을 높이고 품질 균일성을 개선하기 위해 자동 연삭기의 개발과 제작을 완료했으며, 현재 생산에 투입해 사용하고 있습니다.",
