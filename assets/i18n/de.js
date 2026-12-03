@@ -361,7 +361,7 @@ window.BRP_I18N.de = {
  "Black plastic wheel holder with N2 cutting wheel, Ø5.6 × 1.08 × Ø1.42 mm, at 145°.": "Schwarzer Kunststoff-Radhalter mit N2-Schneidrad, Ø5.6 × 1.08 × Ø1.42 mm, 145°.",
  "Red plastic wheel holder with N2 cutting wheel, Ø5.6 × 1.08 × Ø1.42 mm, at 155°.": "Roter Kunststoff-Radhalter mit N2-Schneidrad, Ø5.6 × 1.08 × Ø1.42 mm, 155°.",
  "Developed and ground in-house": "Selbst entwickelt, selbst geschliffen",
- "BRP began developing tungsten carbide cutting wheels in 2009 and has made them at its Anyang factory since 2010. The wheels are finished on BRP's own automatic grinding machine, built in 2014 and upgraded since.": "BRP begann 2009 mit der Entwicklung von Schneidrädern aus Wolframkarbid und fertigt sie seit 2010 im Werk Anyang. Die Räder werden auf BRPs eigener automatischer Schleifmaschine fertiggestellt, die 2014 gebaut und seitdem weiterentwickelt wurde.",
+ "BRP began developing tungsten carbide cutting wheels in 2009 and has made them at its Anyang factory since 2010. Since 2014, BRP has manufactured its wheels using an in-house Automatic Grinding Machine that it continues to refine. This has significantly increased production volume and improved quality consistency and production efficiency.": "BRP begann 2009 mit der Entwicklung von Schneidrädern aus Wolframkarbid und fertigt sie seit 2010 im Werk Anyang. Seit 2014 fertigt BRP seine Räder mit einer selbst entwickelten und kontinuierlich verbesserten automatischen Schleifmaschine. Dadurch konnte BRP die Produktionsmenge deutlich steigern sowie die Qualität gleichmäßiger und die Fertigung effizienter machen.",
  "BRP highlights": "BRP im Überblick",
  "Wheel regrinding": "Rad-Nachschliff",
  "Regrind used wheels": "Gebrauchte Räder",

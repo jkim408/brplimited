@@ -361,7 +361,7 @@ window.BRP_I18N.tr = {
  "Black plastic wheel holder with N2 cutting wheel, Ø5.6 × 1.08 × Ø1.42 mm, at 145°.": "N2 kesme tekerlekli (Ø5.6 × 1.08 × Ø1.42 mm) Siyah plastik tekerlek tutucu, 145°.",
  "Red plastic wheel holder with N2 cutting wheel, Ø5.6 × 1.08 × Ø1.42 mm, at 155°.": "N2 kesme tekerlekli (Ø5.6 × 1.08 × Ø1.42 mm) Kırmızı plastik tekerlek tutucu, 155°.",
  "Developed and ground in-house": "Kendi geliştirmemiz, kendi taşlamamız",
- "BRP began developing tungsten carbide cutting wheels in 2009 and has made them at its Anyang factory since 2010. The wheels are finished on BRP's own automatic grinding machine, built in 2014 and upgraded since.": "BRP, tungsten karbür kesme tekerleklerini 2009'da geliştirmeye başladı ve 2010'dan beri Anyang fabrikasında üretiyor. Tekerlekler, 2014'te yapılan ve o zamandan beri geliştirilen BRP'nin kendi otomatik taşlama makinesinde son işlemden geçirilir.",
+ "BRP began developing tungsten carbide cutting wheels in 2009 and has made them at its Anyang factory since 2010. Since 2014, BRP has manufactured its wheels using an in-house Automatic Grinding Machine that it continues to refine. This has significantly increased production volume and improved quality consistency and production efficiency.": "BRP, tungsten karbür kesme tekerleklerini 2009'da geliştirmeye başladı ve 2010'dan beri Anyang fabrikasında üretiyor. BRP, 2014’ten bu yana tekerleklerini kendi geliştirdiği ve sürekli iyileştirdiği otomatik taşlama makinesiyle üretiyor. Bu sayede üretim hacmi önemli ölçüde arttı, kalite tutarlılığı ve üretim verimliliği iyileşti.",
  "BRP highlights": "BRP öne çıkanlar",
  "Wheel regrinding": "Tekerlek yeniden bileme",
  "Regrind used wheels": "Kullanılmış tekerlekleri",
