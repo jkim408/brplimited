@@ -14,6 +14,7 @@
   var HTML_LANG = { EN: 'en', TR: 'tr', KO: 'ko' };
   var STORE = 'brp-lang';
   var ATTRS = ['aria-label', 'alt', 'title', 'placeholder'];
+  var revision = document.currentScript ? new URL(document.currentScript.src).searchParams.get('v') : null;
   var base = (function () {
     var s = document.currentScript && document.currentScript.src;
     return s ? s.replace(/[^\/]*$/, '') : 'assets/i18n/';
@@ -32,7 +33,7 @@
     if (code === 'EN') return cb({});
     if (window.BRP_I18N[k]) return cb(window.BRP_I18N[k]);
     var s = document.createElement('script');
-    s.src = base + k + '.js';
+    s.src = base + k + '.js' + (revision ? '?v=' + encodeURIComponent(revision) : '');
     s.onload = function () { cb(window.BRP_I18N[k] || {}); };
     s.onerror = function () { cb({}); };
     document.head.appendChild(s);
