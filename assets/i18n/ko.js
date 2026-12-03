@@ -295,7 +295,7 @@ window.BRP_I18N.ko = {
  "Export to Germany begins.": "독일 수출 시작.",
  "Production of guide bushes and die components begins.": "가이드 부시와 금형 부품 생산 시작.",
  "Continued export to Germany.": "독일 수출 지속.",
- "The company changed its name on 5 November.": "11월 5일에 상호를 변경했습니다.",
+ "On 5 November 1999, the company changed its name to BRP LIMITED.": "1999년 11월 5일, 상호를 BRP LIMITED로 변경했습니다.",
  "Factory established in Hwaseong-City, Gyeonggi-Do.": "경기도 화성시에 공장 설립.",
  "Development of tungsten carbide glass cutting wheels and other tools begins.": "텅스텐 카바이드 유리 커팅 휠과 기타 공구 개발 시작.",
  "Carbide cutting tool production starts at the Anyang-City factory.": "안양 공장에서 초경 절삭 공구 생산 시작.",

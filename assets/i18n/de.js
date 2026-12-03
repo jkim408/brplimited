@@ -294,7 +294,7 @@ window.BRP_I18N.de = {
  "Export to Germany begins.": "Beginn des Exports nach Deutschland.",
  "Production of guide bushes and die components begins.": "Beginn der Fertigung von Führungsbuchsen und Werkzeugteilen.",
  "Continued export to Germany.": "Fortgesetzter Export nach Deutschland.",
- "The company changed its name on 5 November.": "Das Unternehmen änderte am 5. November seinen Namen.",
+ "On 5 November 1999, the company changed its name to BRP LIMITED.": "Am 5. November 1999 änderte das Unternehmen seinen Namen in BRP LIMITED.",
  "Factory established in Hwaseong-City, Gyeonggi-Do.": "Gründung des Werks in Hwaseong, Gyeonggi-Do.",
  "Development of tungsten carbide glass cutting wheels and other tools begins.": "Beginn der Entwicklung von Glasschneidrädern aus Wolframkarbid und weiteren Werkzeugen.",
  "Carbide cutting tool production starts at the Anyang-City factory.": "Start der Hartmetall-Werkzeugfertigung im Werk Anyang.",

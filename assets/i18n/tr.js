@@ -294,7 +294,7 @@ window.BRP_I18N.tr = {
  "Export to Germany begins.": "Almanya'ya ihracat başladı.",
  "Production of guide bushes and die components begins.": "Kılavuz burcu ve kalıp parçası üretimi başladı.",
  "Continued export to Germany.": "Almanya'ya ihracat sürdü.",
- "The company changed its name on 5 November.": "Şirket 5 Kasım’da adını değiştirdi.",
+ "On 5 November 1999, the company changed its name to BRP LIMITED.": "Şirket, 5 Kasım 1999’da unvanını BRP LIMITED olarak değiştirdi.",
  "Factory established in Hwaseong-City, Gyeonggi-Do.": "Gyeonggi-Do, Hwaseong'da fabrika kuruldu.",
  "Development of tungsten carbide glass cutting wheels and other tools begins.": "Tungsten karbür cam kesme tekerlekleri ve diğer takımların geliştirilmesi başladı.",
  "Carbide cutting tool production starts at the Anyang-City factory.": "Anyang fabrikasında karbür kesici takım üretimi başladı.",
