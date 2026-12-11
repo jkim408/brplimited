@@ -302,8 +302,6 @@ window.BRP_I18N.tr = {
  "Began exporting glass cutting wheels to float glass plants in Turkiye and was registered as an official supplier to Şişecam.": "Türkiye’deki float cam fabrikalarına cam kesme tekerleği ihracatı başladı ve Şişecam’ın resmî tedarikçisi olarak kaydolundu.",
  "Expanded supply to glass plants in Russia and Europe. Began supplying a Guardian Glass plant in Russia and was registered as an official supplier to Guardian Glass.": "Tedarik Rusya ve Avrupa’daki cam fabrikalarına genişledi. BRP, Guardian Glass’ın Rusya’daki bir fabrikasına ürün tedarik etmeye başladı ve resmî tedarikçi olarak kaydedildi.",
  "Plastic wheel holders developed and first exported.": "Plastik tekerlek tutucular geliştirildi ve ilk kez ihraç edildi.",
- "Early 2027": "2027 başı",
- "BRP Limited plans to change its company name to BRP Industrial Solutions and update its address.": "BRP Limited, şirket unvanını BRP Industrial Solutions olarak değiştirmeyi ve adresini güncellemeyi planlıyor.",
  "2019–Present": "2019–günümüz",
  "Supplied special cutting wheels to plants across Europe, the Middle East and South America.": "Avrupa, Orta Doğu ve Güney Amerika’daki fabrikalara özel kesme tekerlekleri tedarik edildi.",
  "BRP completed the development and manufacture of an automated grinding machine to increase cutting wheel productivity and improve quality consistency. The machine is now in production use.": "BRP, kesme tekerleği üretiminde verimliliği artırmak ve kalite tutarlılığını iyileştirmek için otomatik bir taşlama makinesinin geliştirilmesini ve imalatını tamamladı. Makine üretimde kullanılmaktadır.",

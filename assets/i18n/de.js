@@ -302,8 +302,6 @@ window.BRP_I18N.de = {
  "Began exporting glass cutting wheels to float glass plants in Turkiye and was registered as an official supplier to Şişecam.": "Beginn der Exporte von Glasschneidrädern an Floatglaswerke in der Türkei und Registrierung als offizieller Lieferant von Şişecam.",
  "Expanded supply to glass plants in Russia and Europe. Began supplying a Guardian Glass plant in Russia and was registered as an official supplier to Guardian Glass.": "Die Belieferung wurde auf Glaswerke in Russland und Europa ausgeweitet. BRP begann mit der Belieferung eines russischen Werks von Guardian Glass und wurde als offizieller Lieferant registriert.",
  "Plastic wheel holders developed and first exported.": "Kunststoff-Radhalter entwickelt und erstmals exportiert.",
- "Early 2027": "Anfang 2027",
- "BRP Limited plans to change its company name to BRP Industrial Solutions and update its address.": "BRP Limited plant, den Firmennamen in BRP Industrial Solutions zu ändern und die Adresse zu aktualisieren.",
  "2019–Present": "2019–heute",
  "Supplied special cutting wheels to plants across Europe, the Middle East and South America.": "Spezialschneidräder wurden an Werke in Europa, im Nahen Osten und in Südamerika geliefert.",
  "BRP completed the development and manufacture of an automated grinding machine to increase cutting wheel productivity and improve quality consistency. The machine is now in production use.": "BRP hat die Entwicklung und Fertigung einer automatisierten Schleifmaschine abgeschlossen, um die Produktivität und die gleichbleibende Qualität der Schneidräder zu verbessern. Die Maschine wird bereits in der Produktion eingesetzt.",
