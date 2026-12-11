@@ -18,7 +18,6 @@ window.BRP_I18N.ko = {
  "Main line · manufactured": "주력 제품 · 자체 생산",
  "Glass cutting wheels": "유리 커팅 휠",
  "Glass Cutting Wheels": "유리 커팅 휠",
- "BEYOND GLASS. BEYOND BOUNDARIES.": "유리를 넘어, 한계를 넘어.",
  "Precision for the Glass Industry.": "유리 산업을 위한 정밀 기술",
  "Tungsten carbide glass cutting wheels and precision solutions for glass manufacturers worldwide.": "전 세계 유리 제조사를 위한 초경 유리 커팅 휠과 정밀 솔루션.",
  "Explore Products →": "제품 보기 →",

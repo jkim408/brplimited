@@ -18,7 +18,6 @@ window.BRP_I18N.de = {
  "Main line · manufactured": "Hauptsortiment · Eigenfertigung",
  "Glass cutting wheels": "Glasschneidräder",
  "Glass Cutting Wheels": "Glasschneidräder",
- "BEYOND GLASS. BEYOND BOUNDARIES.": "ÜBER GLAS HINAUS. ÜBER GRENZEN HINAUS.",
  "Precision for the Glass Industry.": "Präzision für die Glasindustrie.",
  "Tungsten carbide glass cutting wheels and precision solutions for glass manufacturers worldwide.": "Hartmetall-Glasschneidräder und Präzisionslösungen für Glashersteller weltweit.",
  "Explore Products →": "Produkte entdecken →",

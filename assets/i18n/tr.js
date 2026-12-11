@@ -18,7 +18,6 @@ window.BRP_I18N.tr = {
  "Main line · manufactured": "Ana ürün grubu · kendi üretimimiz",
  "Glass cutting wheels": "Cam kesme tekerlekleri",
  "Glass Cutting Wheels": "Cam kesme tekerlekleri",
- "BEYOND GLASS. BEYOND BOUNDARIES.": "CAMIN ÖTESİNDE. SINIRLARIN ÖTESİNDE.",
  "Precision for the Glass Industry.": "Cam endüstrisi için hassasiyet.",
  "Tungsten carbide glass cutting wheels and precision solutions for glass manufacturers worldwide.": "Dünya çapındaki cam üreticileri için tungsten karbür cam kesme tekerlekleri ve hassas çözümler.",
  "Explore Products →": "Ürünleri inceleyin →",
