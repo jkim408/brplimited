@@ -3,7 +3,7 @@
  * The page itself is written in English. This script watches the rendered page and swaps
  * English text for the selected language, using the dictionaries in assets/i18n/<code>.js.
  * It hooks into the site's own language menu (EN · TR · KO): whatever code the menu
- * shows is applied. The choice is remembered (localStorage) and can be forced with ?lang=tr.
+ * shows is applied. New visits start in English unless a language is specified with ?lang=tr.
  *
  * To add or fix a translation, edit assets/i18n/tr.js or ko.js:
  * the key is the exact English text on the page, the value is the translation.
@@ -12,7 +12,6 @@
   'use strict';
   var CODES = ['EN', 'TR', 'KO'];
   var HTML_LANG = { EN: 'en', TR: 'tr', KO: 'ko' };
-  var STORE = 'brp-lang';
   var ATTRS = ['aria-label', 'alt', 'title', 'placeholder'];
   var revision = document.currentScript ? new URL(document.currentScript.src).searchParams.get('v') : null;
   var base = (function () {
@@ -188,7 +187,6 @@
   var pending = null;     // language whose dictionary is loading
   function setLang(code) {
     if (CODES.indexOf(code) < 0) code = 'EN';
-    try { localStorage.setItem(STORE, code); } catch (e) {}
     if (code === pending) return;
     if (code === lang && !pending) return;
     pending = code;
@@ -201,11 +199,10 @@
   }
 
   // ---------- start
-  var wanted = null;
+  var wanted = 'EN';
   try {
     var q = new URLSearchParams(location.search).get('lang');
     if (q) wanted = q.toUpperCase();
-    else wanted = localStorage.getItem(STORE);
   } catch (e) {}
   if (CODES.indexOf(wanted) < 0) wanted = null;
   var synced = false;
